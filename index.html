@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rental Car</title>
+    <!-- LINK TO CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- IMPORT BOXICONS -->
+    <link
+      href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <h1 class="header-title">Car<span>Rental</span></h1>
+      <div class="header-nav-auth">
+        <nav class="header_nav">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#cars">Cars</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-btn">
+          <button class="btn-primary">Register</button>
+          <button class="btn-secondary">Login</button>
+        </div>
+      </div>
+      <!-- MOBILE -->
+      <div class="header_menu">
+        <i class="bxr bx-menu-right"></i>
+        <i class="bxr bx-x"></i>
+      </div>
+    </header>
+
+    <main>
+      <!-- HOME -->
+      <section id="home" class="home section-menu">
+        <div class="home_content">
+          <h1 class="home_title">
+            <span>Rent The Car</span>
+            You Need , when you Neet It.
+          </h1>
+          <p class="home_desc">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis
+            ipsam ratione voluptatum! Magnam tempora temporibus delectus nemo
+            animi illum nostrum facilis porro, autem tempore error!
+          </p>
+          <button class="btn-primary">
+            Discover Now
+            <i class="bxr bx-arrow-right-stroke"></i>
+          </button>
+          <form action="#" class="search_car_section">
+            <div class="text-input">
+              <label for="location">Pickup location</label>
+              <input
+                type="text"
+                name="location"
+                id="location"
+                placeholder="Pickup location"
+              />
+            </div>
+            <div class="text-input">
+              <label for="Pickupdate">Pickup Date</label>
+              <input
+                type="text"
+                name="Pickupdate"
+                id="Pickupdate"
+                placeholder="Pickup Date"
+              />
+            </div>
+            <div class="text-input">
+              <label for="Retrun-date">Retrun Date</label>
+              <input
+                type="text"
+                name="Retrundate"
+                id="Retrundate"
+                placeholder="Retrun Date"
+              />
+            </div>
+            <button class="btn-primary">
+              <i class="bxr bx-search-big"></i>
+              Search
+            </button>
+          </form>
+        </div>
+        <div class="home_rectangle">
+          <img src="golden-car.png" class="home_img" alt="" />
+        </div>
+      </section>
+
+      <!-- CARS -->
+      <section id="cars" class="cars section-menu">
+        <h1 class="title-section">Lasted <span>Inventory</span></h1>
+        <p class="desc-section">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maiores
+          aspernatur recusandae, reprehenderit necessitatibus beatae voluptatem.
+        </p>
+        <div class="car__list_btn">
+          <button class="btn-primary" data-brand="all">All</button>
+          <button class="btn-secondary" data-brand="tesla">Tesla</button>
+          <button class="btn-secondary" data-brand="toyota">Toyota</button>
+        </div>
+
+        <div class="cars_list_cards">
+          <div class="car_card" data-brand="tesla">
+            <img class="car_card_car_img" src="tesla-3.png" alt="" />
+            <h1>tesla Model 3</h1>
+            <div class="car_card_info">
+              <div class="cars_card_info_item">
+                <i class="bxr bxs-chair"></i>
+                <span>6 seat</span>
+              </div>
+              <div class="cars_card_info_item">
+                <i class="bxr bxs-tachometer-alt"></i>
+                <span>90 km</span>
+              </div>
+            </div>
+            <div class="cars_card_price_rent">
+              <h3 class="car_price">99$ <span>/Day</span></h3>
+              <button class="btn-primary">
+                Rent Now
+                <i class="bxr bx-plus"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2 -->
+            <div class="car_card" data-brand="tesla">
+            <img class="car_card_car_img" src="tesla-s.png" alt="" />
+            <h1>tesla Model S</h1>
+            <div class="car_card_info">
+              <div class="cars_card_info_item">
+                <i class="bxr bxs-chair"></i>
+                <span>6 seat</span>
+              </div>
+              <div class="cars_card_info_item">
+                <i class="bxr bxs-tachometer-alt"></i>
+                <span>90 km</span>
+              </div>
+            </div>
+            <div class="cars_card_price_rent">
+              <h3 class="car_price">99$ <span>/Day</span></h3>
+              <button class="btn-primary">
+                Rent Now
+                <i class="bxr bx-plus"></i>
+              </button>
+            </div>
+          </div>
+         <!-- 3 -->
+           <div class="car_card" data-brand="tesla">
+            <img class="car_card_car_img" src="tesla-x.png" alt="" />
+            <h1>tesla Model x</h1>
+            <div class="car_card_info">
+              <div class="cars_card_info_item">
+                <i class="bxr bxs-chair"></i>
+                <span>6 seat</span>
+              </div>
+              <div class="cars_card_info_item">
+                <i class="bxr bxs-tachometer-alt"></i>
+                <span>90 km</span>
+              </div>
+            </div>
+            <div class="cars_card_price_rent">
+              <h3 class="car_price">99$ <span>/Day</span></h3>
+              <button class="btn-primary">
+                Rent Now
+                <i class="bxr bx-plus"></i>
+              </button>
+            </div>
+          </div>
+           <!-- 4 -->
+             <div class="car_card" data-brand="toyota">
+            <img class="car_card_car_img" src="toyota-2755.png" alt="" />
+            <h1>Toyota 2755</h1>
+            <div class="car_card_info">
+              <div class="cars_card_info_item">
+                <i class="bxr bxs-chair"></i>
+                <span>6 seat</span>
+              </div>
+              <div class="cars_card_info_item">
+                <i class="bxr bxs-tachometer-alt"></i>
+                <span>90 km</span>
+              </div>
+            </div>
+            <div class="cars_card_price_rent">
+              <h3 class="car_price">99$ <span>/Day</span></h3>
+              <button class="btn-primary">
+                Rent Now
+                <i class="bxr bx-plus"></i>
+              </button>
+            </div>
+          </div>
+
+           
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="about section-menu">
+        <img class="about_car_img" src="white-car.png" alt="">
+        <div class="circle"></div>
+
+        <div class="about-section">
+            <h1 class="title-section about-title">
+                Why choose US? 
+            </h1>
+            <p class="desc-section about-desc">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nulla dolorum ducimus corrupti. Fugiat, excepturi voluptate!
+            </p>
+          <div class="about-list-info">
+            <div class="card-info">
+                <div class="card-info-icon"><i class='bxr  bxs-star'></i></div>
+                <div class="card-info-text">
+                    <h2>wide selection of Quality Cars</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum nostrum distinctio asperiores? Tempore, provident soluta!</p>
+                </div>
+            </div>
+            <div class="card-info">
+                <div class="card-info-icon"><i class='bxr  bxs-wallet'></i> </div>
+                <div class="card-info-text">
+                    <h2>Afforadable Rates with With no hidden fee</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum nostrum distinctio asperiores? Tempore, provident soluta!</p>
+                </div>
+            </div>
+            <div class="card-info">
+                <div class="card-info-icon"><i class='bxr  bxs-timer'></i></div>
+                <div class="card-info-text">
+                    <h2>Exellent Customer service & 24/7</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum nostrum distinctio asperiores? Tempore, provident soluta!</p>
+                </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section id="testimonials" class="testimonials section-menu">
+        <h1 class="title-section">What <span>Our Costumers </span> Say</h1>
+
+        <div class="testimonials_list_card">
+            <div class="testimonials-card">
+                <div class="testimonials-card-img">
+                    <img src="face-itali-melo.jpg" alt="">
+                </div>
+                <h2 class="testimonials_name">itali melo</h2>
+                <div class="testimonials_rate">
+                    <i class='bxr  bxs-star'></i> 
+                    <i class='bxr  bxs-star'></i> 
+                    <i class='bxr  bxs-star'></i> 
+                    <i class='bxr  bxs-star'></i> 
+                    <i class='bxr  bxs-star'></i> 
+                    <span>5.0</span>
+                </div>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia optio quas dolorem atque quidem magni libero fugiat consequatur debitis culpa.</p>
+            </div>
+
+            <div class="testimonials-card">
+                <div class="testimonials-card-img">
+                    <img src="face-erik-lucatero.jpg" alt="">
+                </div>
+                <h2 class="testimonials_name">erik-lucatero</h2>
+                <div class="testimonials_rate">
+                    <i class='bxr  bxs-star'></i> 
+                    <i class='bxr  bxs-star'></i> 
+                    <i class='bxr  bxs-star'></i> 
+                    <i class='bxr  bxs-star'></i> 
+                    <i class='bxr  bxs-star'></i> 
+                    <span>5.0</span>
+                </div>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia optio quas dolorem atque quidem magni libero fugiat consequatur debitis culpa.</p>
+            </div>
+
+            <div class="testimonials-card">
+                <div class="testimonials-card-img">
+                    <img src="face-joseph-gonzales.jpg" alt="">
+                </div>
+                <h2 class="testimonials_name">joseph-gonzales</h2>
+                <div class="testimonials_rate">
+                    <i class='bxr  bxs-star'></i> 
+                    <i class='bxr  bxs-star'></i> 
+                    <i class='bxr  bxs-star'></i> 
+                    <i class='bxr  bxs-star'></i> 
+                    <i class='bxr  bxs-star'></i> 
+                    <span>5.0</span>
+                </div>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia optio quas dolorem atque quidem magni libero fugiat consequatur debitis culpa.</p>
+            </div>
+
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="contact section-menu">
+        <h1 class="title-section contact_title">
+          Contact Us
+        </h1>
+        <p class="desc-section contact-desc">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Error ab soluta distinctio sapiente incidunt ex quasi. Sunt harum quidem voluptatibus!
+        </p>
+        <div class="contact-content">
+          <form action="" class="contact_form">
+            <div class="text-input">
+              <label for="Full-name">Full Name</label>
+              <input type="text" name="Full-name" id="Full-name" placeholder="Your full Name" >
+            </div>
+            <div class="text-input">
+              <label for="Email">Email</label>
+              <input type="email" name="Email" id="email" placeholder="Your full Email" >
+            </div>
+            <div class="text-input">
+              <label for="massage">Massage</label>
+              <textarea name="message" id="message" placeholder="Your Message" rows="5"></textarea>
+            </div>
+            <button class="btn-primary">Submit</button>
+          </form>
+          <div class="contact_list-info">
+            <div class="card-info">
+                <div class="card-info-icon">
+                  <i class='bxr  bxs-location'></i> 
+                </div>
+                <div class="card-info-text">
+                  <h3>location</h3>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, nihil?</p>
+                </div>
+              </div>
+
+             <div class="card-info">
+              <div class="card-info">
+                <div class="card-info-icon">
+                  <i class='bxr  bxs-envelope'></i> 
+                </div>
+                <div class="card-info-text">
+                  <h3>Email</h3>
+                  <p>CarRenta@gmail.com</p>
+                </div>
+              </div>
+            </div>
+             <div class="card-info">
+              <div class="card-info">
+                <div class="card-info-icon">
+                  <i class='bxr  bxs-phone'></i> 
+                </div>
+                <div class="card-info-text">
+                  <h3>Phone</h3>
+                  <p>0312-9173781</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="footer section-menu">
+        <div class="footer_content">
+          <div>
+            <h1>CarRental</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas pariatur iure, iste facere iusto assumenda.</p>
+
+          </div>
+          <div class="footer-menu">
+            <span class="footer-menu-title">Menu</span>
+             <ul>
+                
+              <li><a href="#home">Home</a></li>
+                  <li><a href="#cars">Cars</a></li>
+                  <li><a href="#about">About</a></li>
+                  <li><a href="#testimonials">Testimonials</a></li>
+                  <li><a href="#contact">Contact</a></li>
+                  
+                
+              </ul>
+          </div>
+          <div class="footer-menu">
+            <span class="footer-menu-title">Follow US</span>
+            <ul>
+              <li><a href="#facebook">Facebook</a></li>
+              <li><a href="#instagram">Instagram</a></li>
+              <li><a href="#linkedin">Linkedin</a></li>
+                
+            </ul>
+          </div>
+        </div>
+        <div class="footer-divider">
+          <p class="footer-copyright">
+            &copy;2025 CarRental | <strong>Created By Shahzaib</strong>
+          </p>
+        </div>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+      ScrollReveal({
+        delay: 400,
+        distance: "60px",
+        duration: 2000,
+      });
+      ScrollReveal().reveal('.home_title');
+    
+      ScrollReveal().reveal('.home_desc',{
+        delay:600, 
+      });
+      ScrollReveal().reveal('.home_content .btn-primary',{
+        delay:800,
+      });
+      ScrollReveal().reveal('.home_img',{
+        delay:600,
+        origin:'right',
+        duration:2500
+      });
+      ScrollReveal().reveal('.search_car_section',{
+        delay:1000,
+        origin:'left'
+      });
+
+      // cars
+        ScrollReveal().reveal('.title-section');
+      ScrollReveal().reveal('.desc-section',{
+        delay:600,
+      });
+        
+      ScrollReveal().reveal('.car__list_btn',{
+        delay:600,
+        interval:300
+      });
+      ScrollReveal().reveal('.cars_list_cards .car_card',{
+        delay:1000,
+        interval:300
+      });
+      // about
+         ScrollReveal().reveal('.about_car_img',{
+        delay:600,
+        origin:'left',
+        duration:2500
+      });
+   
+      ScrollReveal().reveal('.about-list-info .card-info',{
+        delay:1000,
+        interval:600
+      });
+      // testimontions
+           ScrollReveal().reveal('.testimonials_list_card .testimonials-card',{
+        delay:1000,
+        interval:600
+      });
+      // CONTACT
+         ScrollReveal().reveal('.contact_form .text-input',{
+        delay:1000,
+        interval:600
+      });
+         ScrollReveal().reveal('.contact_form .btn-primary',{
+        delay:2500,
+        // interval:300
+      });
+         ScrollReveal().reveal('.contact_list-info .card-info',{
+        delay:1000,
+        interval:600
+      });
+    </script>
+  </body>
+</html>
